@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Jonathan Barber – Corte e barba com hora marcada</title>
+  <meta name="description" content="Barbeiro a domicílio: corte, barba e navalha na sua casa. Escolha o serviço, o dia e o horário e confirme pelo WhatsApp.">
+  <link rel="canonical" href="https://jonathanbarber.com.br/">
+  <meta name="robots" content="index,follow">
+  <meta name="theme-color" content="#101733">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Jonathan Barber – Barbeiro a domicílio">
+  <meta property="og:description" content="Corte e barba na navalha na sua casa. Agende em 4 passos.">
+  <meta property="og:url" content="https://jonathanbarber.com.br/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,600&family=Archivo:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/main.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HairSalon",
+    "name": "Jonathan Barber",
+    "description": "Barbeiro a domicílio: corte, barba e navalha na sua casa.",
+    "url": "https://jonathanbarber.com.br/",
+    "telephone": "+5511999999999",
+    "priceRange": "R$15-R$70",
+    "areaServed": { "@type": "City", "name": "Guarulhos" },
+    "openingHoursSpecification": [{
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+      "opens": "13:00",
+      "closes": "20:00"
+    }]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="hero">
+    <div class="wrap">
+      <div>
+        <h1>Jonathan <span>Barber</span></h1>
+        <p>Corte e barba na navalha, na sua casa. Você escolhe o horário, o Jonathan vai até você.</p>
+        <a class="btn" href="#agendar">Agendar meu horário</a>
+      </div>
+      <div class="pole" role="img" aria-label="Poste de barbeiro girando">
+        <b class="t"></b><i class="t"></i><div class="tube"></div><i class="b"></i><b class="b"></b>
+      </div>
+    </div>
+    <p class="hours">Atendimento em casa, seg a sáb, das 13h às 20h</p>
+  </header>
+
+  <aside class="strip" aria-hidden="true">
+    <div>Corte clássico &nbsp; Barba na navalha &nbsp; Degradê &nbsp; Sobrancelha &nbsp; Pezinho &nbsp; Corte clássico &nbsp; Barba na navalha &nbsp; Degradê &nbsp; Sobrancelha &nbsp; Pezinho &nbsp;</div>
+  </aside>
+
+  <main id="conteudo">
+    <section id="servicos" aria-labelledby="titulo-servicos">
+      <div class="wrap">
+        <h2 id="titulo-servicos">O que a gente faz</h2>
+        <p class="sub">Toque num serviço para já escolher ele no agendamento.</p>
+        <ul class="svc" id="services-list" aria-label="Lista de serviços"></ul>
+      </div>
+    </section>
+
+    <section id="agendar" aria-labelledby="titulo-agendamento">
+      <div class="wrap">
+        <h2 id="titulo-agendamento">Marque seu horário</h2>
+        <p class="sub">Em 4 passos. O Jonathan atende na sua casa e confirma tudo pelo WhatsApp.</p>
+        <form class="card" id="booking-form">
+          <fieldset class="step">
+            <legend>1. Serviço</legend>
+            <p class="sum" id="selected-service" aria-live="polite">Escolha na lista acima.</p>
+          </fieldset>
+
+          <fieldset class="step">
+            <legend>2. Dia</legend>
+            <div class="days" id="days" aria-label="Dias disponíveis"></div>
+          </fieldset>
+
+          <fieldset class="step">
+            <legend>3. Horário</legend>
+            <div class="times" id="times" aria-label="Horários disponíveis"></div>
+            <p class="msg" id="times-message" aria-live="polite">Escolha um dia primeiro.</p>
+          </fieldset>
+
+          <fieldset class="step" style="margin-bottom: 0">
+            <legend>4. Seus dados e onde atender</legend>
+            <label for="name">Seu nome</label>
+            <input id="name" name="name" type="text" autocomplete="name" placeholder="Como te chamamos?" required>
+            <label for="phone">Seu WhatsApp</label>
+            <input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="(11) 90000-0000" required>
+            <label for="address">Endereço do atendimento</label>
+            <input id="address" name="address" type="text" autocomplete="street-address" placeholder="Rua, número e bairro" required>
+            <label for="reference">Complemento ou ponto de referência (opcional)</label>
+            <input id="reference" name="reference" type="text" placeholder="Apto, bloco, portão azul...">
+            <label class="ck" for="consent">
+              <input type="checkbox" id="consent" name="consent" required>
+              <span>Li e concordo com a <a href="pages/privacidade.html" target="_blank" rel="noopener">Política de Privacidade</a>.</span>
+            </label>
+            <button class="btn full" id="confirm" type="submit" disabled>Confirmar pelo WhatsApp</button>
+            <div class="ok" id="booking-result" role="status" aria-live="polite"></div>
+          </fieldset>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p class="serif">Jonathan Barber</p>
+      <p>Atendimento a domicílio em Guarulhos e região.</p>
+      <p>Segunda a sábado, das 13h às 20h. Domingo fechado.</p>
+      <p><a href="https://wa.me/5511999999999">WhatsApp (11) 99999-9999</a></p>
+      <p><a href="https://instagram.com/">Instagram @jonathanbarber</a></p>
+      <p class="fine">Nome, telefone e endereço usados só para marcar e realizar seu atendimento. Pedidos de exclusão: fale com o Jonathan pelo WhatsApp.</p>
+      <nav class="fine" aria-label="Informações legais">
+        <a href="pages/privacidade.html">Privacidade</a> &nbsp;
+        <a href="pages/termos.html">Termos de uso</a> &nbsp;
+        <a href="pages/cookies.html">Cookies</a>
+      </nav>
+    </div>
+  </footer>
+
+  <nav class="bar" id="bar" aria-label="Atalho para agendamento">
+    <div class="pole" aria-hidden="true"><b class="t"></b><i class="t"></i><div class="tube"></div><i class="b"></i><b class="b"></b></div>
+    <a class="btn" href="#agendar">Agendar horário</a>
+  </nav>
+
+  <script src="assets/js/booking.js" defer></script>
+</body>
+</html>
